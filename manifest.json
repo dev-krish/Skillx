@@ -1,7 +1,7 @@
 {
     "name": "LocalSkillHub",
     "short_name": "SkillHub",
-    "start_url": "index.html",
+    "start_url": "./index.html",
     "display": "standalone",
     "background_color": "#ffffff",
     "theme_color": "#4f46e5",

@@ -446,7 +446,37 @@ function setupEventListeners() {
             }
         });
     }
+
+    // Demo Login Button
+    const demoLoginBtn = document.getElementById('demo-login-btn');
+    if (demoLoginBtn) {
+        demoLoginBtn.addEventListener('click', () => {
+            demoLogin();
+        });
+    }
 }
+
+function demoLogin() {
+    const demoUser = {
+        name: "Demo User",
+        email: "demo@example.com",
+        password: "password123"
+    };
+
+    // Check if demo user exists, if not, register them
+    const users = JSON.parse(localStorage.getItem('lsh_users')) || [];
+    if (!users.find(u => u.email === demoUser.email)) {
+        registerUser(demoUser.name, demoUser.email, demoUser.password);
+    }
+
+    // Login
+    if (loginUser(demoUser.email, demoUser.password)) {
+        window.location.href = 'index.html';
+    } else {
+        alert('Demo login failed. Please try again.');
+    }
+}
+
 
 // --- Details Page Logic ---
 function loadSkillDetails() {
