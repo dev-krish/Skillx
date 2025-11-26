@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LocalSkillHub - Hire Local Talent</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">LocalSkillHub</a>
+            <div class="nav-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="skills.html">Browse Skills</a>
+                <a href="add-skill.html">Post Your Skill</a>
+                <a href="about.html">About</a>
+                <!-- Login button injected by JS -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="container">
+            <h1>Hire Local Talent. Fast. Simple. Trusted.</h1>
+            <p>A platform to find skilled people around you – tutors, artists, editors, and more.</p>
+            <div class="hero-buttons">
+                <a href="skills.html" class="btn btn-primary">Browse Skills</a>
+                <a href="add-skill.html" class="btn btn-outline">Post Your Skill</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Problem & Solution -->
+    <section class="container">
+        <div class="prob-sol-grid">
+            <div class="prob-card">
+                <h3>What's the problem?</h3>
+                <ul>
+                    <li>Hard to find help locally</li>
+                    <li>Big platforms ignore small communities</li>
+                    <li>Trust issues with unknown freelancers</li>
+                </ul>
+            </div>
+            <div class="sol-card">
+                <h3>How we solve it</h3>
+                <ul>
+                    <li>Local-only talent verification</li>
+                    <li>Direct contact with no middleman</li>
+                    <li>Student-friendly & affordable</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="container">
+        <h2 style="text-align: center; margin-bottom: 2rem;">Explore Categories</h2>
+        <div class="categories-grid">
+            <a href="skills.html?cat=Tutor" class="cat-card">
+                <span class="cat-icon">📚</span>
+                <h4>Tutors</h4>
+            </a>
+            <a href="skills.html?cat=Art" class="cat-card">
+                <span class="cat-icon">🎨</span>
+                <h4>Art & Design</h4>
+            </a>
+            <a href="skills.html?cat=Photo" class="cat-card">
+                <span class="cat-icon">📸</span>
+                <h4>Photography</h4>
+            </a>
+            <a href="skills.html?cat=Music" class="cat-card">
+                <span class="cat-icon">🎸</span>
+                <h4>Music</h4>
+            </a>
+            <a href="skills.html?cat=Tech" class="cat-card">
+                <span class="cat-icon">💻</span>
+                <h4>Tech & Coding</h4>
+            </a>
+            <a href="skills.html?cat=Other" class="cat-card">
+                <span class="cat-icon">✨</span>
+                <h4>Other</h4>
+            </a>
+        </div>
+    </section>
+
+    <!-- Featured Talent -->
+    <section class="container" style="background-color: #f8fafc; border-radius: 20px; padding: 3rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+            <h2>Top Rated Talent</h2>
+            <a href="skills.html" style="color: var(--primary); font-weight: 600;">View All &rarr;</a>
+        </div>
+        <div id="featured-skills-container" class="skills-grid">
+            <!-- Skills loaded via JS -->
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="container">
+        <h2 style="text-align: center;">How It Works</h2>
+        <div class="steps-container">
+            <div class="step">
+                <div class="step-number">1</div>
+                <h4>Browse Skills</h4>
+                <p>Explore categories and find the right talent for your needs.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">2</div>
+                <h4>Choose Talent</h4>
+                <p>Check profiles, ratings, and reviews to make an informed choice.</p>
+            </div>
+            <div class="step">
+                <div class="step-number">3</div>
+                <h4>Contact Directly</h4>
+                <p>Call or WhatsApp them directly to discuss your project.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3>LocalSkillHub</h3>
+            <p>Connecting local talent with local needs.</p>
+            <br>
+            <p>&copy; 2024 LocalSkillHub. Made for Skill X Project.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js')
+                .then(() => console.log('Service Worker Registered'))
+                .catch((error) => console.log('Service Worker Registration Failed:', error));
+        }
+    </script>
+</body>
+
+</html>

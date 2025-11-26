@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Post Your Skill - LocalSkillHub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">LocalSkillHub</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="skills.html">Browse Skills</a>
+                <a href="add-skill.html" class="active">Post Your Skill</a>
+                <a href="about.html">About</a>
+                <!-- Login button injected by JS -->
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Post Your Skill</h1>
+            <p>Earn by sharing what you're good at. Join our community today.</p>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <div class="container" style="display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; align-items: start;">
+
+        <!-- Form -->
+        <div class="form-container" style="width: 100%; margin: 0;">
+            <form id="add-skill-form">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" name="name" class="form-control" required
+                        placeholder="e.g. Rahul Sharma">
+                </div>
+
+                <div class="form-group">
+                    <label for="skillTitle">Skill Title</label>
+                    <input type="text" id="skillTitle" name="skillTitle" class="form-control" required
+                        placeholder="e.g. Guitar Lessons for Beginners">
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Category</label>
+                    <select id="category" name="category" class="form-control" required>
+                        <option value="Tutor">Tutor</option>
+                        <option value="Art">Art & Design</option>
+                        <option value="Photo">Photography</option>
+                        <option value="Music">Music</option>
+                        <option value="Tech">Tech & Coding</option>
+                        <option value="Other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="location">Location / Area</label>
+                    <input type="text" id="location" name="location" class="form-control" required
+                        placeholder="e.g. Salt Lake, Kolkata">
+                </div>
+
+                <div class="form-group">
+                    <label for="price">Price (₹ per hour)</label>
+                    <input type="number" id="price" name="price" class="form-control" required placeholder="300">
+                </div>
+
+                <div class="form-group">
+                    <label for="contact">Contact Number / WhatsApp</label>
+                    <input type="tel" id="contact" name="contact" class="form-control" required
+                        placeholder="+91 98765 43210">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Short Description</label>
+                    <textarea id="description" name="description" class="form-control" required
+                        placeholder="Describe your skill, experience, and what you offer..."></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Skill</button>
+            </form>
+        </div>
+
+        <!-- Info Box -->
+        <div>
+            <div class="card" style="background: #f0fdf4; border: 1px solid #bbf7d0;">
+                <h3 style="color: #15803d;">Why post your skill?</h3>
+                <ul style="list-style: none; margin-top: 1rem;">
+                    <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: #15803d;">✔</span> Get local clients easily
+                    </li>
+                    <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: #15803d;">✔</span> Build your portfolio
+                    </li>
+                    <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: #15803d;">✔</span> Earn extra money
+                    </li>
+                    <li style="margin-bottom: 0.8rem; display: flex; align-items: center; gap: 0.5rem;">
+                        <span style="color: #15803d;">✔</span> Help your community
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card" style="margin-top: 2rem; background: #eff6ff; border: 1px solid #bfdbfe;">
+                <h3 style="color: #1d4ed8;">Safety Tips</h3>
+                <p style="font-size: 0.9rem; margin-top: 0.5rem;">
+                    Always meet in public places or use online modes for initial sessions. Verify details before
+                    making
+                    payments.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <h3>LocalSkillHub</h3>
+            <p>&copy; 2024 LocalSkillHub. Made for Skill X Project.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            navigator.serviceWorker.register('service-worker.js');
+        }
+    </script>
+</body>
+
+</html>
